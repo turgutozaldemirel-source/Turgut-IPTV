@@ -3365,9 +3365,9 @@
     "last_result": "ok"
   },
   "auto:29f1b9705fc9cf8ba4e130184e1f32136c6e3aa9600ee7a864df9b304cc0881b": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "unknown"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:c44ae5b0645c05c7d146f3130e0fb8acb76b143023ca0a73ac5cf0ac521ccf03": {
     "failures": 0,
@@ -3458,9 +3458,9 @@
     "last_result": "ok"
   },
   "auto:0ac64e1347a2d064d942b19f7625c28786c7a600e42238420f191ee9dde2876e": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:fc84573c00735eab1e638ff7aa07dbb50cc4837ad2a5d402eb73dbe23d468355": {
     "failures": 6,
@@ -3578,7 +3578,7 @@
     "last_result": "ok"
   },
   "auto:22df189cf89a2c4e777f903400bb8b28085d85247c409402bddbd959a7696e26": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -3775,7 +3775,7 @@
   "auto:b3340fa697e7d952c3d7c5d23554dc619027c6d1785f974ceb3bdac7ee18ecd7": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:bfd49f284316cf24b1d4b7c7bcc25dd26f20c7777eb2a8f9b229ea1efb266af0": {
     "failures": 0,
@@ -3985,7 +3985,7 @@
   "auto:3f4d17b7511f2b98b3773d1848ef2b9a2776d113d60f71b3005185c780df073a": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:2e38bf5e64815208bf033ad065bdf218e05e0ac0cda9b5686e1895359f7f7e54": {
     "failures": 0,
@@ -4283,7 +4283,7 @@
   "auto:2b622f52d595e01c787eb7864f907d5235b5ec86ce32d5354ba10084dcd7ee05": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:3357077bd4cab2e16ae6e1a625bee7696588a8211492daa9a9f908611dcc5235": {
     "failures": 0,
@@ -4343,7 +4343,7 @@
   "auto:6cce23d3881cf69340e5473c3bae32db66386cdf80ead705c7d85a2bc4e14cb6": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:a51738a555650ee3134a024aa7b085e14411c35c1832bd4bde1c174677fa8828": {
     "failures": 0,
@@ -4361,7 +4361,7 @@
     "last_result": "ok"
   },
   "auto:923476e0b5da1d6a4f59877517e27b3788179f990725a6cf01b12791f15ab272": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -4558,7 +4558,7 @@
   "auto:47127c782ba1cb47b50aa5a4e6f533202cbf4960f2b01315a834609501358bc3": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:604cf0f59fcfcf541f71240b7f8c2496fe77d97a23eafc68115884bcc133b752": {
     "failures": 0,
@@ -4603,12 +4603,12 @@
   "auto:a93243245e14d8505e7ed21a6a5e0087d7927f7206f410f6c383fa5846cfe8aa": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:c32715d81a66ee6eeefcec89c5c4a743f88789974d0280379647e3de35fed2a9": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:c7f8c9f77acb76193da5f4128c1543c48dcea75233dbd34ba915a4ace340c94c": {
     "failures": 0,
@@ -4796,7 +4796,7 @@
   "auto:6ec110af183402a65592d4731cd8594510712614024076a588ce07c54030763d": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:779ade0e9de3eadf67ae08f90551934be1b9de27cd3d2e4b54092991abae26e0": {
     "failures": 0,
@@ -5006,7 +5006,7 @@
   "auto:9a5c6a6442845433f128aac28cfa09779bf881ba08409afab89274a7b1ea3e00": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:c5a971f317aac487c3d6c2bc2fbe88ede94851b87081009a162c5fb2d3e0ff7f": {
     "failures": 0,
@@ -5171,7 +5171,7 @@
   "auto:4fa35863c5d2d61627d499dfc35b4799164a4754207b6fe0710c414af535dce7": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:90f059c04f0931e849faf90b0433721cd70b5b4d5311bc7515092ffcb4f665ca": {
     "failures": 0,
@@ -5186,7 +5186,7 @@
   "auto:1269b3957dab9a86f72ec36c4d6c4f382e9021369de3a5c7a2c4cec35d74e395": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:76b663c6a225827812a66ad78808eba26c4015588574faeced73684c8fc48d53": {
     "failures": 0,
@@ -5259,9 +5259,9 @@
     "last_result": "ok"
   },
   "auto:cf6806ac8b39a1cd4074dc853ea5fa5ca994ec14b4af1ca52aff300c2c3ce8bc": {
-    "failures": 1,
-    "first_failure": "2026-12-09T11:22:45.283678+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:547980b9c8e880e79599e2abde9636bcefab5f4624bbf2b1daf27b70f61a4881": {
     "failures": 0,
@@ -5269,9 +5269,9 @@
     "last_result": "ok"
   },
   "auto:dc550519e3d464ffa35ffbc0dbc58cf25b1325899a553fd976fd51d7be47f52d": {
-    "failures": 1,
-    "first_failure": "2026-12-09T11:22:45.283678+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:baa9b9093a8f5239062d39b196e5709a7081274a17fcebbd86ec097cb39a1534": {
     "failures": 0,
@@ -5346,7 +5346,7 @@
   "auto:9310e4f9b17981a300dc076c3bc2cea83cbd12ff1ded636a43470cdffe7e36d4": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:8bed50b164891e85aca2002548aaa1a74b92f40ba03e7056e4e5740a79f71257": {
     "failures": 0,
@@ -5374,7 +5374,7 @@
     "last_result": "ok"
   },
   "auto:a07b89b6faf7a6472524df6d5a3a3077e0f17dd28cc26a84d0f0e5f84574e768": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -5401,7 +5401,7 @@
   "auto:84ba9a2c236db1e97be8a8ad928d84e9def2702217e903987066b017863079a1": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:610ecd17416799a0ccaf9b6d627625af54d5398d637409cffd4d944ba4000cfb": {
     "failures": 0,
@@ -5429,7 +5429,7 @@
     "last_result": "unknown"
   },
   "auto:4a7809f05e05be5ef0e0bdd933f82ae901075284312f282e2fa7064b3d9b73c3": {
-    "failures": 4,
+    "failures": 5,
     "first_failure": "2026-12-07T21:54:12.946187+00:00",
     "last_result": "dead"
   },
@@ -5574,9 +5574,9 @@
     "last_result": "ok"
   },
   "auto:84124cad6c54ed6a675e0c5f2b6eb3b3cfdd505ccadf146e48073623f7706fd3": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:a75363bdae3969fa67cbf646be1e55143d3a962011bdc7ceb090815a2f78ebe0": {
     "failures": 0,
@@ -5609,14 +5609,14 @@
     "last_result": "ok"
   },
   "auto:19669e417caa10a3e8c9e1e544e9606e045a17df3fa75e79447b283d9c2c5850": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
   "auto:9efb6f65ddafcbe50bd50fd8852ab3bee707f2705dbefbc0678063e72fd7c788": {
-    "failures": 2,
-    "first_failure": "2026-12-08T23:33:50.068159+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:7ae8c3bc75172c51680325f5d9bf8e341222e883d847dd5b2149ac7ae1d63e32": {
     "failures": 0,
@@ -5819,9 +5819,9 @@
     "last_result": "ok"
   },
   "auto:df0cbc4467e0a1369f605855a58d2e0a357c47936af06ad4bf334d60ee25b57b": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:267038d23510e3bdffb7f88e68b6e4ea486222dd4f018be58d3eda2bbe202a80": {
     "failures": 0,
@@ -5999,12 +5999,12 @@
     "last_result": "ok"
   },
   "auto:6244699e1ecfe88cd0fb9284c5b83e26ced3cbf1b6ae6322e1bef2a137ef2c5b": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:ccef48841413abf9e31120be9bf181a413b8e9935a94ac890d4883f70e4d53e5": {
-    "failures": 1,
+    "failures": 2,
     "first_failure": "2026-12-09T11:22:45.283678+00:00",
     "last_result": "dead"
   },
@@ -6119,9 +6119,9 @@
     "last_result": "ok"
   },
   "auto:e14afa9ba40c8b057892f176832bde45e423fd9ee15de12de5db6d3e529b5b7f": {
-    "failures": 2,
-    "first_failure": "2026-12-08T23:33:50.068159+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:f2ded0519a067ee62bd13d300a76973ab291cbc7e61da60ebcc58f7e11bdd512": {
     "failures": 0,
@@ -6339,7 +6339,7 @@
     "last_result": "ok"
   },
   "auto:df811244313aaf98b92da2ff0c9f02602bc38a3946ae52a2e266cc3ee5fdd2ba": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -6354,7 +6354,7 @@
     "last_result": "ok"
   },
   "auto:93de3413fab73b3d53efcfb3e531f3d83f57e9ccd3d90d1bf0a1ab062586bafc": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -6436,7 +6436,7 @@
   "auto:298217dc35924eab17982019f1cbdce17f6fe59d92ca72e54a59be55e2cbade8": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:f55fd15e6dbd4ac296fa82b1cde054404a7049894a7c8983a7a6594dbf79a581": {
     "failures": 0,
@@ -6496,7 +6496,7 @@
   "auto:dfdcc3328b4bf90b767313369526477d2651e77bbccbf4fd8e6711302669847c": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:ce23a6f317b4579fa03ec867561ff4bf71ed596e277057536f60fc1eb29d9bf8": {
     "failures": 0,
@@ -6536,7 +6536,7 @@
   "auto:a573f988627813aab0b0021266002a14563040a30f6c0aa2d7cc1fdc3ecd3649": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:4796f1c3cb71c43c4f456174f99a4c85827a5653ec981fb6b3d91a873c8fe4e2": {
     "failures": 0,
@@ -6564,7 +6564,7 @@
   "auto:70c848c1d5e36fe322499f122c880a3af1e881d74a142abea9a0b2b574acddd1": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:b8d73a3bb4393bb1c7a9ae490828bf872a0df828664780273c879d309645849b": {
     "failures": 0,
@@ -6697,7 +6697,7 @@
     "last_result": "ok"
   },
   "auto:fdc7d84549a9f536bc3ace8543cdc6da8e82a145ab9669b7685747ff93afc98f": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:33:50.068159+00:00",
     "last_result": "dead"
   },
@@ -6857,9 +6857,9 @@
     "last_result": "ok"
   },
   "auto:8bf87763fde562aa0f4895b164390299a8bfa5ec727f9294665cc3b30476e195": {
-    "failures": 2,
-    "first_failure": "2026-12-08T23:33:50.068159+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:b81da8929fd75ec8b292c5c0e5032b61c7aa3986eab59c6f2c84a3963d2498e9": {
     "failures": 0,
@@ -6942,9 +6942,9 @@
     "last_result": "dead"
   },
   "auto:7546f4b7d0fc9a3d11d6a8d603b1e60310bc12465b01f541ccb788e724c408d3": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:00.520426+00:00",
+    "last_result": "dead"
   },
   "auto:ad0b7ff7f2b40a5f54809910e1532acf7649a5fd4f53f72531455c1b58f208dd": {
     "failures": 0,
@@ -6992,7 +6992,7 @@
   "auto:6ca6d3ffaa509bd646439a97e95165b1285f7527a48ee1013877031e152a809b": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:0e930a5bbd43fd4ca54324a7d2b756d41f42107b83526bef3c2d0eb42e45a12a": {
     "failures": 0,
@@ -7248,7 +7248,7 @@
   "auto:07d8ab56ad46367766065b01292ae90fe2b69729aab400d7d5bcbaf97e0f0aaf": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:75624c8bb59e96c760983086dab3f53536e2817804310b10b8047b78ccb782c7": {
     "failures": 0,
@@ -7730,9 +7730,9 @@
     "last_result": "ok"
   },
   "manual:5b89dfc6208dea86af1a47abb79cf8b53cce5d5f84ad40af9f6bcbf0f60abe77": {
-    "failures": 1,
-    "first_failure": "2026-12-09T11:23:08.794337+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "manual:188dcc87361f9dbf954fb3b0b2537cf78e748b50dc6e9781dc353dffc07d3f80": {
     "failures": 0,
@@ -7908,9 +7908,9 @@
     "last_result": "ok"
   },
   "manual:9413b39926195fd49975b8ad550baa7005838e387f27bc15c49e3bd6b757537e": {
-    "failures": 2,
-    "first_failure": "2026-12-08T23:34:15.613420+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "manual:68a9c67b934d1b1110988b6382a3585da329df460ab48fe3a936f4970a2af60f": {
     "failures": 0,
@@ -7993,7 +7993,7 @@
     "last_result": "ok"
   },
   "manual:07134fd84cfb2983bba8b91123ac3654123493afd3cb95cfde1df39c868c8a66": {
-    "failures": 4,
+    "failures": 5,
     "first_failure": "2026-12-07T21:54:38.801427+00:00",
     "last_result": "dead"
   },
@@ -8106,9 +8106,9 @@
     "last_result": "ok"
   },
   "manual:80b313e47b43d4243f2153f5dc617e2d6ac15a61584bba85b216362a29c1fc27": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:f8da4415492ff6c683260403bf93b79caac2f7c536b4f9b7870665fdfbc2f2f3": {
     "failures": 0,
@@ -8229,14 +8229,14 @@
     "last_result": "ok"
   },
   "manual:d675cd188ce472bc0d0f3e958e10d88f5bb9b51cbeb302a3af26c5153fcd6112": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:7e7e1d8aeaef636af7843ed1289983a0a727c0e69c7d354695490fd82247a0ef": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:0bf850846e691f303122299282bf00618d5277efea6de9aa9ea1370ea5370704": {
     "failures": 0,
@@ -8249,9 +8249,9 @@
     "last_result": "ok"
   },
   "manual:111ac1dbee08effe2ce8e4a4ef301c5aca9fb1131f7c910089488203eec63271": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:a968929fc8fdf08dad1473a0522a9be17d2533f2a8f321bd77ef952cf17900e2": {
     "failures": 0,
@@ -8264,9 +8264,9 @@
     "last_result": "ok"
   },
   "manual:9db47542decbc0adfbfc0e3a2df6e877cfd10e13936a407b13bc8e77c3d5b2a8": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:82721130e796df3e51c3f88be0e730fc284365c00867a72b2701c584f9f57b14": {
     "failures": 0,
@@ -8321,7 +8321,7 @@
   "manual:bd6e8ea489d1d7ceb2fe40e87da5ee784270976121106b0cb21465f902159f03": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "manual:b7ea93066eb58b28f6e11e49cd9a3b3a5f03614f0b4f5cc3af295fba2e67095a": {
     "failures": 0,
@@ -8339,9 +8339,9 @@
     "last_result": "ok"
   },
   "manual:baaa022112ba15b1d94a38c1979f18cf74552dd82a8fe371a123806bd9433c84": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:f09b265ea2e3916ee15601e950fcde1961f76f1fb25fd1692688742b3e73d045": {
     "failures": 0,
@@ -8677,7 +8677,7 @@
   "manual:942b7221b7f9adcca563645b5d514b46fca104aa4045c7c2ae56ddc5c7d91fde": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "manual:301f922c78160557ddf9d35567b275191edc73c17f13b4013d62e82718cc0eec": {
     "failures": 0,
@@ -8793,7 +8793,7 @@
     "last_result": "ok"
   },
   "manual:999eb88e516cd60bdac1dc0ee62ed28558afa1840e5fc33761b6af11e4589a9e": {
-    "failures": 3,
+    "failures": 4,
     "first_failure": "2026-12-08T10:57:09.189167+00:00",
     "last_result": "dead"
   },
@@ -9008,9 +9008,9 @@
     "last_result": "ok"
   },
   "manual:39341501c3e075e482b6c3a01b7292114476b29b0fdd2eddff49bf91a1efe462": {
-    "failures": 1,
-    "first_failure": "2026-12-09T11:23:08.794337+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "manual:1d6af00c750ab3dec163c93a20732b76c03d79dde5fa3daa987bfaf314dbbf90": {
     "failures": 0,
@@ -9333,7 +9333,7 @@
     "last_result": "ok"
   },
   "manual:debcec621971e07922dfd401da4d5c4c7924ca7ab1806b656a6549d341de4680": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:34:15.613420+00:00",
     "last_result": "dead"
   },
@@ -9683,7 +9683,7 @@
   "manual:e87b9c41be1f9d7d0bcbc078012ddcb1234e191d8342448bbafdc98cb241ffeb": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "manual:7e419e5cab39cb1356b33dba45646a2c3e515908d3c5bf20f7e3460f945e190a": {
     "failures": 0,
@@ -11844,7 +11844,7 @@
     "last_result": "dead"
   },
   "manual:d18490051334a38855895bc72788de86e36f1b78f662210a11695652deb5c32f": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:34:15.613420+00:00",
     "last_result": "dead"
   },
@@ -12152,9 +12152,9 @@
     "last_result": "ok"
   },
   "manual:9f8a00c3d99973dda1327df63a887ae7bec528ceafb517df378235b387d3deb1": {
-    "failures": 0,
-    "first_failure": null,
-    "last_result": "ok"
+    "failures": 1,
+    "first_failure": "2026-12-10T03:02:22.382471+00:00",
+    "last_result": "dead"
   },
   "manual:b2a1d75f79670c6079213e18ed0cbc8f9b5c0b396b1665b4cf77e62b85a12931": {
     "failures": 0,
@@ -12187,7 +12187,7 @@
     "last_result": "ok"
   },
   "manual:7ba9081551c1dbce1d7ca349dfb72b4adeb60617a3336b2b6c9351eaad8ec844": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:34:15.613420+00:00",
     "last_result": "dead"
   },
@@ -12197,12 +12197,12 @@
     "last_result": "ok"
   },
   "manual:afe5388b201e81cdc19458b5666a4df96df0deb401bb71a254bb03982408e9e0": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:34:15.613420+00:00",
     "last_result": "dead"
   },
   "manual:4e3a7b20ffe1c8edc702adb3869150b6ad8db96b526c8cdd8d7c3e9fff2f8b5b": {
-    "failures": 2,
+    "failures": 3,
     "first_failure": "2026-12-08T23:34:15.613420+00:00",
     "last_result": "dead"
   },
@@ -12587,7 +12587,7 @@
     "last_result": "unknown"
   },
   "auto:0c7c350f9ef0db9b9e553826c03b50035c6ca8b783edb0f74c43360966f1cc2d": {
-    "failures": 4,
+    "failures": 5,
     "first_failure": "2026-12-07T21:54:12.946187+00:00",
     "last_result": "dead"
   },
@@ -12723,12 +12723,12 @@
   "auto:d9b3a8ec951b76a597dd1290d710552b578bf9848976855c28254f74db698a26": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:ec270554759f1bfd23e2d5e7b2091349f9405cd5ed104929c7e5b537254d6877": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:e52511a316b20446ff11235ff0e3e92295d749ff7f976be43278d9abeeb13acf": {
     "failures": 0,
@@ -12758,7 +12758,7 @@
   "auto:1a006dbdb2ecaf586c2f085c31e6c122b95cc2ee63e7d48754471f204aadbb3a": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:62451cb18cb9de3b4038ada7e85643b0d89176a9ad9a05a91d703c53cab104a1": {
     "failures": 0,
@@ -12768,7 +12768,7 @@
   "auto:beb04a45fb298539dbb0e5bd3d01e12b20beb2a730c420b431b2ce209f0abbcd": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:b56102e208dbe88fe8265dcb3a289a11abce7c3339253195e83029bb781df82e": {
     "failures": 0,
@@ -12801,30 +12801,30 @@
   "auto:18111374e7ea95f4f4288ddda7e655e80fa3b455cd8ca76540bc4df4b62183cc": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:ee23b2615526369dffc840c2c25ac097f140ebf2c0b849ea2aca96940aa5803f": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:882d5499081aa8b359821bed4d61e4bf34550af4a5fee240ff00336196e0b503": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:59e8cdf32d374edf3a2f974e8c8517cab85bedc24d573a4627f93a3c7d3a6197": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "ok"
+    "last_result": "unknown"
   },
   "auto:58945888e48c070df65148317471bb273f2c97b7d06d8e627784969ffb0676f6": {
     "last_result": "unknown"
   },
   "auto:e04cf73846693308b6d24cbb159abe45f6db2da2f4e291b38f58a47593042332": {
-    "failures": 1,
-    "first_failure": "2026-12-09T11:22:45.283678+00:00",
-    "last_result": "dead"
+    "failures": 0,
+    "first_failure": null,
+    "last_result": "ok"
   },
   "auto:c963cb0d6468f1bf08a4a9f5ac5ef4a5ea1211ff7cd1affd5d81dd4e112013ca": {
     "failures": 0,
@@ -12866,7 +12866,7 @@
   "auto:534c2c7c8b84128553d6bba532fa675b1c1906c2f1a6b04181bcdfc74e255510": {
     "failures": 0,
     "first_failure": null,
-    "last_result": "unknown"
+    "last_result": "ok"
   },
   "auto:ecdec94da26f80306106c9f7d7dcd7b1685c1f8033c2d4943e54fae0c61828ff": {
     "last_result": "unknown"
