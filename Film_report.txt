@@ -1,5 +1,5 @@
 TURGUT FILM ARŞİVİ
-Güncelleme: 2026-12-29T02:58:36.296443+00:00
+Güncelleme: 2026-12-29T12:33:44.284392+00:00
 Başarılı film kaynağı: 2/2
 4K: 746 film | film-4k.m3u
 1080P: 2759 film | film-1080p.m3u
